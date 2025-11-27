@@ -12,4 +12,4 @@ javadoc MojaKlasa.java
 javadoc MojaKlasa.java
 
 Wynik
-Tutaj uczeń prezentuje screen z wynikiem działania w/w polecenia wykonanego na swoim komputerze
+!(<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ccb22e6e-cbe2-486d-8971-4466eb57af9e" />)

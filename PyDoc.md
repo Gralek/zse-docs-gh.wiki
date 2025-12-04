@@ -6,8 +6,7 @@ To narzędzie jest dostępne jako moduł do instalacji z managera pakietów `pip
 
 `pip install pydoc`<br>
 `python3 -m pip install pydoc`
-
-<br><br>
+<br>
 ## Użycie<br>
 Gdy moduł pydoc jest zarejestrowany jako aplikacja w systemie opercyjnym:
 

@@ -1,5 +1,9 @@
+# Narzędzie phpDocumentator
+Link: <https://www.phpdoc.org/>
+
+
 # Instalacja<br>
-To narzędzie jest dostępne do pobrania jako PHParchiwum `pip` przez ?społeczność PHP
+To narzędzie jest dostępne do pobrania jako PHParchiwum `pip` przez społeczność PHP
 
 ## Użycie<br>
 `./phpDocumentator -d katalogKlas mojaDokumentacja`

@@ -1,1 +1,8 @@
-php
+Instalacja<br>
+To narzędzie jest dostępne do pobrania jako PHParchiwum `pip` przez ?społeczność PHP
+
+Użycie<br>
+`./phpDocumentator -d katalogKlas mojaDokumentacja`
+
+Wynik
+Tutaj uczeń prezentuje screen z wynikiem działania w/w polecenia wykonanego na swoim komputerze
